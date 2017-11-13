@@ -1,4 +1,4 @@
-Welcome to the trophy-avai wiki!
+Bem vindo ao trophy-avai wiki!
 
 O Trofeu Avai é um sistema destinado ao gerenciamento de notas de jogadores dos jogos do time Avai F.C.
 
