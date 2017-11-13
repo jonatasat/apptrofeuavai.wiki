@@ -1,0 +1,4 @@
+===Regras de Negócios===
+
+RN001 - A imagem do campo com as notas dos jogadores deve ser de acordo com cada partida de futebol <br>
+RN002 - A imagem do campo deve conter somente os jogadores que jogaram a partida, independentemente, se são titulares ou reservas <br>
