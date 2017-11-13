@@ -1,0 +1,11 @@
+===Requisitos Funcionais===
+
+RN001 - O sistema deve permitir que o usuário possa logar no sistema com credenciais válidas <br>
+RN002 - O sistema deve permitir o gerenciamento de usuários <br>
+RN003 - O sistema deve permitir o gerenciamento de partidas de futebol <br>
+RN004 - O sistema deve permitir o gerenciamento de jogadores, incluindo titulares e reservas <br>
+RN005 - O sistema deve permitir atribuir notas aos jogadores <br>
+RN006 - O sistema deve possuir uma imagem de um campo de futebol mostrando os jogadores escalados e suas notas <br>
+RN007 - O sistema deve permitir efetuar o logoff de usuários <br>
+<br>
+*Gerenciamento = inclusão, edição, listagem e remoção. <br>
