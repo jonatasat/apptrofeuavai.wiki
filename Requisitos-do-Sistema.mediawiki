@@ -7,5 +7,6 @@ RN004 - O sistema deve permitir o gerenciamento de jogadores, incluindo titulare
 RN005 - O sistema deve permitir atribuir notas aos jogadores <br>
 RN006 - O sistema deve possuir uma imagem de um campo de futebol mostrando os jogadores escalados e suas notas <br>
 RN007 - O sistema deve permitir efetuar o logoff de usuários <br>
+RN008 - O cadastro de partidas deve possuir calendário para definição da data da partida <br>
 <br>
 *Gerenciamento = inclusão, edição, listagem e remoção. <br>
