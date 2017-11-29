@@ -1,1 +1,1 @@
-# Telas
+Esta página contém todas as telas do sistema Troféu Avai
